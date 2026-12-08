@@ -4,8 +4,8 @@
   "sourceUrl": "https://optenergy.it/dati/",
   "originalSourceUrl": "https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti",
   "license": "CC BY 4.0",
-  "period": "2026-12-06",
-  "generatedAt": "2026-12-08T00:33:53.769Z",
+  "period": "2026-12-07",
+  "generatedAt": "2026-12-08T22:27:01.812Z",
   "geography": "province",
   "fuelTypes": [
     "benzina_self",
@@ -19,13 +19,13 @@
       "benzina_self": {
         "median": 1.899,
         "q1": 1.88,
-        "q3": 1.902,
+        "q3": 1.899,
         "stations": 119
       },
       "gasolio_self": {
-        "median": 2.179,
-        "q1": 2.16,
-        "q3": 2.188,
+        "median": 2.169,
+        "q1": 2.159,
+        "q3": 2.179,
         "stations": 119
       }
     },
@@ -34,22 +34,22 @@
       "name": "Alessandria",
       "benzina_self": {
         "median": 1.88,
-        "q1": 1.879,
+        "q1": 1.878,
         "q3": 1.899,
-        "stations": 202
+        "stations": 203
       },
       "gasolio_self": {
         "median": 2.16,
         "q1": 2.149,
         "q3": 2.179,
-        "stations": 205
+        "stations": 206
       }
     },
     {
       "code": "AN",
       "name": "Ancona",
       "benzina_self": {
-        "median": 1.889,
+        "median": 1.88,
         "q1": 1.879,
         "q3": 1.899,
         "stations": 212
@@ -66,13 +66,13 @@
       "name": "Valle d'Aosta/Vallée d'Aoste",
       "benzina_self": {
         "median": 1.899,
-        "q1": 1.897,
+        "q1": 1.886,
         "q3": 1.909,
         "stations": 70
       },
       "gasolio_self": {
         "median": 2.179,
-        "q1": 2.167,
+        "q1": 2.16,
         "q3": 2.189,
         "stations": 67
       }
@@ -98,12 +98,12 @@
       "name": "L'Aquila",
       "benzina_self": {
         "median": 1.899,
-        "q1": 1.888,
+        "q1": 1.885,
         "q3": 1.918,
         "stations": 134
       },
       "gasolio_self": {
-        "median": 2.179,
+        "median": 2.169,
         "q1": 2.159,
         "q3": 2.189,
         "stations": 137
@@ -115,11 +115,11 @@
       "benzina_self": {
         "median": 1.899,
         "q1": 1.88,
-        "q3": 1.905,
+        "q3": 1.899,
         "stations": 145
       },
       "gasolio_self": {
-        "median": 2.179,
+        "median": 2.177,
         "q1": 2.16,
         "q3": 2.188,
         "stations": 145
@@ -129,9 +129,9 @@
       "code": "AT",
       "name": "Asti",
       "benzina_self": {
-        "median": 1.88,
+        "median": 1.879,
         "q1": 1.859,
-        "q3": 1.899,
+        "q3": 1.898,
         "stations": 112
       },
       "gasolio_self": {
@@ -146,7 +146,7 @@
       "name": "Avellino",
       "benzina_self": {
         "median": 1.907,
-        "q1": 1.895,
+        "q1": 1.889,
         "q3": 1.949,
         "stations": 187
       },
@@ -161,15 +161,15 @@
       "code": "BA",
       "name": "Bari",
       "benzina_self": {
-        "median": 1.899,
+        "median": 1.898,
         "q1": 1.88,
-        "q3": 1.905,
+        "q3": 1.9,
         "stations": 364
       },
       "gasolio_self": {
-        "median": 2.175,
+        "median": 2.165,
         "q1": 2.159,
-        "q3": 2.184,
+        "q3": 2.179,
         "stations": 367
       }
     },
@@ -178,14 +178,14 @@
       "name": "Bergamo",
       "benzina_self": {
         "median": 1.879,
-        "q1": 1.868,
+        "q1": 1.865,
         "q3": 1.899,
         "stations": 315
       },
       "gasolio_self": {
         "median": 2.16,
-        "q1": 2.153,
-        "q3": 2.185,
+        "q1": 2.149,
+        "q3": 2.179,
         "stations": 307
       }
     },
@@ -193,7 +193,7 @@
       "code": "BI",
       "name": "Biella",
       "benzina_self": {
-        "median": 1.888,
+        "median": 1.88,
         "q1": 1.875,
         "q3": 1.899,
         "stations": 69
@@ -209,13 +209,13 @@
       "code": "BL",
       "name": "Belluno",
       "benzina_self": {
-        "median": 1.897,
+        "median": 1.89,
         "q1": 1.88,
         "q3": 1.899,
         "stations": 96
       },
       "gasolio_self": {
-        "median": 2.169,
+        "median": 2.167,
         "q1": 2.159,
         "q3": 2.185,
         "stations": 87
@@ -231,7 +231,7 @@
         "stations": 134
       },
       "gasolio_self": {
-        "median": 2.178,
+        "median": 2.175,
         "q1": 2.149,
         "q3": 2.199,
         "stations": 133
@@ -241,16 +241,16 @@
       "code": "BO",
       "name": "Bologna",
       "benzina_self": {
-        "median": 1.885,
-        "q1": 1.878,
+        "median": 1.88,
+        "q1": 1.877,
         "q3": 1.905,
-        "stations": 323
+        "stations": 322
       },
       "gasolio_self": {
-        "median": 2.178,
+        "median": 2.168,
         "q1": 2.159,
         "q3": 2.189,
-        "stations": 324
+        "stations": 323
       }
     },
     {
@@ -258,14 +258,14 @@
       "name": "Brindisi",
       "benzina_self": {
         "median": 1.899,
-        "q1": 1.894,
+        "q1": 1.885,
         "q3": 1.919,
         "stations": 160
       },
       "gasolio_self": {
-        "median": 2.169,
+        "median": 2.165,
         "q1": 2.159,
-        "q3": 2.185,
+        "q3": 2.179,
         "stations": 160
       }
     },
@@ -279,7 +279,7 @@
         "stations": 475
       },
       "gasolio_self": {
-        "median": 2.179,
+        "median": 2.169,
         "q1": 2.158,
         "q3": 2.189,
         "stations": 470
@@ -289,7 +289,7 @@
       "code": "BT",
       "name": "Barletta-Andria-Trani",
       "benzina_self": {
-        "median": 1.898,
+        "median": 1.889,
         "q1": 1.879,
         "q3": 1.909,
         "stations": 92
@@ -297,7 +297,7 @@
       "gasolio_self": {
         "median": 2.16,
         "q1": 2.149,
-        "q3": 2.179,
+        "q3": 2.178,
         "stations": 94
       }
     },
@@ -305,14 +305,14 @@
       "code": "BZ",
       "name": "Bolzano/Bozen",
       "benzina_self": {
-        "median": 1.905,
-        "q1": 1.899,
+        "median": 1.899,
+        "q1": 1.895,
         "q3": 1.919,
         "stations": 153
       },
       "gasolio_self": {
-        "median": 2.18,
-        "q1": 2.177,
+        "median": 2.179,
+        "q1": 2.175,
         "q3": 2.199,
         "stations": 154
       }
@@ -321,15 +321,15 @@
       "code": "CA",
       "name": "Cagliari",
       "benzina_self": {
-        "median": 1.899,
-        "q1": 1.88,
-        "q3": 1.905,
+        "median": 1.885,
+        "q1": 1.879,
+        "q3": 1.899,
         "stations": 176
       },
       "gasolio_self": {
-        "median": 2.177,
+        "median": 2.165,
         "q1": 2.16,
-        "q3": 2.185,
+        "q3": 2.179,
         "stations": 176
       }
     },
@@ -338,15 +338,15 @@
       "name": "Campobasso",
       "benzina_self": {
         "median": 1.899,
-        "q1": 1.889,
+        "q1": 1.884,
         "q3": 1.919,
-        "stations": 97
+        "stations": 96
       },
       "gasolio_self": {
-        "median": 2.185,
-        "q1": 2.167,
+        "median": 2.179,
+        "q1": 2.16,
         "q3": 2.199,
-        "stations": 99
+        "stations": 98
       }
     },
     {
@@ -369,25 +369,25 @@
       "code": "CH",
       "name": "Chieti",
       "benzina_self": {
-        "median": 1.899,
+        "median": 1.898,
         "q1": 1.879,
-        "q3": 1.914,
-        "stations": 179
+        "q3": 1.912,
+        "stations": 178
       },
       "gasolio_self": {
-        "median": 2.177,
+        "median": 2.169,
         "q1": 2.159,
         "q3": 2.189,
-        "stations": 183
+        "stations": 182
       }
     },
     {
       "code": "CI",
       "name": "Sulcis Iglesiente",
       "benzina_self": {
-        "median": 1.887,
+        "median": 1.88,
         "q1": 1.879,
-        "q3": 1.905,
+        "q3": 1.904,
         "stations": 47
       },
       "gasolio_self": {
@@ -407,7 +407,7 @@
         "stations": 85
       },
       "gasolio_self": {
-        "median": 2.169,
+        "median": 2.165,
         "q1": 2.159,
         "q3": 2.179,
         "stations": 85
@@ -417,13 +417,13 @@
       "code": "CN",
       "name": "Cuneo",
       "benzina_self": {
-        "median": 1.899,
-        "q1": 1.88,
-        "q3": 1.9,
+        "median": 1.898,
+        "q1": 1.879,
+        "q3": 1.899,
         "stations": 292
       },
       "gasolio_self": {
-        "median": 2.179,
+        "median": 2.177,
         "q1": 2.159,
         "q3": 2.189,
         "stations": 296
@@ -435,11 +435,11 @@
       "benzina_self": {
         "median": 1.88,
         "q1": 1.849,
-        "q3": 1.905,
+        "q3": 1.899,
         "stations": 106
       },
       "gasolio_self": {
-        "median": 2.167,
+        "median": 2.165,
         "q1": 2.159,
         "q3": 2.189,
         "stations": 105
@@ -449,15 +449,15 @@
       "code": "CR",
       "name": "Cremona",
       "benzina_self": {
-        "median": 1.889,
+        "median": 1.88,
         "q1": 1.869,
-        "q3": 1.9,
+        "q3": 1.899,
         "stations": 137
       },
       "gasolio_self": {
-        "median": 2.168,
+        "median": 2.16,
         "q1": 2.149,
-        "q3": 2.18,
+        "q3": 2.179,
         "stations": 136
       }
     },
@@ -466,13 +466,13 @@
       "name": "Cosenza",
       "benzina_self": {
         "median": 1.899,
-        "q1": 1.889,
+        "q1": 1.885,
         "q3": 1.919,
         "stations": 257
       },
       "gasolio_self": {
         "median": 2.179,
-        "q1": 2.169,
+        "q1": 2.165,
         "q3": 2.189,
         "stations": 258
       }
@@ -481,13 +481,13 @@
       "code": "CT",
       "name": "Catania",
       "benzina_self": {
-        "median": 1.889,
+        "median": 1.885,
         "q1": 1.879,
         "q3": 1.899,
         "stations": 360
       },
       "gasolio_self": {
-        "median": 2.16,
+        "median": 2.159,
         "q1": 2.149,
         "q3": 2.179,
         "stations": 362
@@ -505,7 +505,7 @@
       "gasolio_self": {
         "median": 2.179,
         "q1": 2.16,
-        "q3": 2.198,
+        "q3": 2.195,
         "stations": 155
       }
     },
@@ -535,7 +535,7 @@
         "stations": 155
       },
       "gasolio_self": {
-        "median": 2.174,
+        "median": 2.169,
         "q1": 2.159,
         "q3": 2.18,
         "stations": 156
@@ -548,13 +548,13 @@
         "median": 1.889,
         "q1": 1.877,
         "q3": 1.899,
-        "stations": 146
+        "stations": 145
       },
       "gasolio_self": {
-        "median": 2.169,
+        "median": 2.166,
         "q1": 2.157,
         "q3": 2.189,
-        "stations": 145
+        "stations": 144
       }
     },
     {
@@ -564,28 +564,28 @@
         "median": 1.899,
         "q1": 1.88,
         "q3": 1.939,
-        "stations": 198
+        "stations": 197
       },
       "gasolio_self": {
         "median": 2.179,
-        "q1": 2.16,
+        "q1": 2.159,
         "q3": 2.198,
-        "stations": 209
+        "stations": 208
       }
     },
     {
       "code": "FI",
       "name": "Firenze",
       "benzina_self": {
-        "median": 1.889,
+        "median": 1.885,
         "q1": 1.879,
         "q3": 1.899,
         "stations": 285
       },
       "gasolio_self": {
-        "median": 2.177,
+        "median": 2.165,
         "q1": 2.159,
-        "q3": 2.18,
+        "q3": 2.179,
         "stations": 286
       }
     },
@@ -593,13 +593,13 @@
       "code": "FM",
       "name": "Fermo",
       "benzina_self": {
-        "median": 1.895,
+        "median": 1.889,
         "q1": 1.879,
-        "q3": 1.9,
+        "q3": 1.899,
         "stations": 85
       },
       "gasolio_self": {
-        "median": 2.169,
+        "median": 2.16,
         "q1": 2.159,
         "q3": 2.187,
         "stations": 87
@@ -609,7 +609,7 @@
       "code": "FR",
       "name": "Frosinone",
       "benzina_self": {
-        "median": 1.897,
+        "median": 1.889,
         "q1": 1.88,
         "q3": 1.914,
         "stations": 233
@@ -625,15 +625,15 @@
       "code": "GE",
       "name": "Genova",
       "benzina_self": {
-        "median": 1.889,
-        "q1": 1.88,
-        "q3": 1.904,
+        "median": 1.887,
+        "q1": 1.879,
+        "q3": 1.899,
         "stations": 212
       },
       "gasolio_self": {
-        "median": 2.169,
+        "median": 2.167,
         "q1": 2.16,
-        "q3": 2.186,
+        "q3": 2.181,
         "stations": 212
       }
     },
@@ -657,13 +657,13 @@
       "code": "GR",
       "name": "Grosseto",
       "benzina_self": {
-        "median": 1.89,
+        "median": 1.88,
         "q1": 1.879,
-        "q3": 1.914,
+        "q3": 1.909,
         "stations": 129
       },
       "gasolio_self": {
-        "median": 2.169,
+        "median": 2.16,
         "q1": 2.159,
         "q3": 2.189,
         "stations": 129
@@ -673,13 +673,13 @@
       "code": "IM",
       "name": "Imperia",
       "benzina_self": {
-        "median": 1.898,
+        "median": 1.893,
         "q1": 1.88,
         "q3": 1.909,
         "stations": 70
       },
       "gasolio_self": {
-        "median": 2.178,
+        "median": 2.176,
         "q1": 2.16,
         "q3": 2.186,
         "stations": 72
@@ -689,13 +689,13 @@
       "code": "IS",
       "name": "Isernia",
       "benzina_self": {
-        "median": 1.902,
-        "q1": 1.899,
-        "q3": 1.942,
+        "median": 1.899,
+        "q1": 1.885,
+        "q3": 1.924,
         "stations": 40
       },
       "gasolio_self": {
-        "median": 2.182,
+        "median": 2.179,
         "q1": 2.159,
         "q3": 2.199,
         "stations": 40
@@ -705,14 +705,14 @@
       "code": "KR",
       "name": "Crotone",
       "benzina_self": {
-        "median": 1.905,
-        "q1": 1.891,
-        "q3": 1.926,
+        "median": 1.899,
+        "q1": 1.888,
+        "q3": 1.919,
         "stations": 46
       },
       "gasolio_self": {
         "median": 2.197,
-        "q1": 2.185,
+        "q1": 2.181,
         "q3": 2.209,
         "stations": 46
       }
@@ -721,15 +721,15 @@
       "code": "LC",
       "name": "Lecco",
       "benzina_self": {
-        "median": 1.889,
+        "median": 1.885,
         "q1": 1.859,
         "q3": 1.899,
         "stations": 85
       },
       "gasolio_self": {
-        "median": 2.179,
+        "median": 2.169,
         "q1": 2.159,
-        "q3": 2.185,
+        "q3": 2.18,
         "stations": 85
       }
     },
@@ -737,8 +737,8 @@
       "code": "LE",
       "name": "Lecce",
       "benzina_self": {
-        "median": 1.905,
-        "q1": 1.898,
+        "median": 1.9,
+        "q1": 1.889,
         "q3": 1.929,
         "stations": 383
       },
@@ -753,13 +753,13 @@
       "code": "LI",
       "name": "Livorno",
       "benzina_self": {
-        "median": 1.889,
+        "median": 1.885,
         "q1": 1.879,
-        "q3": 1.904,
+        "q3": 1.899,
         "stations": 142
       },
       "gasolio_self": {
-        "median": 2.165,
+        "median": 2.16,
         "q1": 2.157,
         "q3": 2.189,
         "stations": 142
@@ -771,11 +771,11 @@
       "benzina_self": {
         "median": 1.88,
         "q1": 1.869,
-        "q3": 1.899,
+        "q3": 1.898,
         "stations": 71
       },
       "gasolio_self": {
-        "median": 2.168,
+        "median": 2.167,
         "q1": 2.152,
         "q3": 2.179,
         "stations": 71
@@ -791,9 +791,9 @@
         "stations": 246
       },
       "gasolio_self": {
-        "median": 2.177,
+        "median": 2.169,
         "q1": 2.159,
-        "q3": 2.189,
+        "q3": 2.187,
         "stations": 245
       }
     },
@@ -804,13 +804,13 @@
         "median": 1.889,
         "q1": 1.879,
         "q3": 1.899,
-        "stations": 179
+        "stations": 180
       },
       "gasolio_self": {
-        "median": 2.169,
+        "median": 2.165,
         "q1": 2.159,
-        "q3": 2.183,
-        "stations": 179
+        "q3": 2.179,
+        "stations": 180
       }
     },
     {
@@ -819,13 +819,13 @@
       "benzina_self": {
         "median": 1.879,
         "q1": 1.869,
-        "q3": 1.899,
+        "q3": 1.889,
         "stations": 196
       },
       "gasolio_self": {
-        "median": 2.168,
+        "median": 2.165,
         "q1": 2.159,
-        "q3": 2.185,
+        "q3": 2.179,
         "stations": 195
       }
     },
@@ -839,9 +839,9 @@
         "stations": 151
       },
       "gasolio_self": {
-        "median": 2.177,
+        "median": 2.169,
         "q1": 2.159,
-        "q3": 2.184,
+        "q3": 2.18,
         "stations": 150
       }
     },
@@ -849,15 +849,15 @@
       "code": "ME",
       "name": "Messina",
       "benzina_self": {
-        "median": 1.899,
+        "median": 1.889,
         "q1": 1.879,
-        "q3": 1.905,
+        "q3": 1.899,
         "stations": 194
       },
       "gasolio_self": {
-        "median": 2.179,
-        "q1": 2.16,
-        "q3": 2.189,
+        "median": 2.169,
+        "q1": 2.159,
+        "q3": 2.18,
         "stations": 194
       }
     },
@@ -868,13 +868,13 @@
         "median": 1.88,
         "q1": 1.879,
         "q3": 1.899,
-        "stations": 653
+        "stations": 652
       },
       "gasolio_self": {
-        "median": 2.168,
+        "median": 2.165,
         "q1": 2.159,
         "q3": 2.185,
-        "stations": 643
+        "stations": 642
       }
     },
     {
@@ -887,9 +887,9 @@
         "stations": 172
       },
       "gasolio_self": {
-        "median": 2.167,
+        "median": 2.16,
         "q1": 2.159,
-        "q3": 2.185,
+        "q3": 2.18,
         "stations": 170
       }
     },
@@ -897,9 +897,9 @@
       "code": "MO",
       "name": "Modena",
       "benzina_self": {
-        "median": 1.893,
+        "median": 1.887,
         "q1": 1.879,
-        "q3": 1.905,
+        "q3": 1.899,
         "stations": 262
       },
       "gasolio_self": {
@@ -913,14 +913,14 @@
       "code": "MS",
       "name": "Massa-Carrara",
       "benzina_self": {
-        "median": 1.899,
+        "median": 1.898,
         "q1": 1.88,
         "q3": 1.909,
         "stations": 70
       },
       "gasolio_self": {
         "median": 2.177,
-        "q1": 2.166,
+        "q1": 2.165,
         "q3": 2.189,
         "stations": 71
       }
@@ -929,7 +929,7 @@
       "code": "MT",
       "name": "Matera",
       "benzina_self": {
-        "median": 1.898,
+        "median": 1.897,
         "q1": 1.88,
         "q3": 1.929,
         "stations": 75
@@ -937,7 +937,7 @@
       "gasolio_self": {
         "median": 2.179,
         "q1": 2.159,
-        "q3": 2.199,
+        "q3": 2.198,
         "stations": 75
       }
     },
@@ -953,7 +953,7 @@
       "gasolio_self": {
         "median": 2.158,
         "q1": 2.129,
-        "q3": 2.179,
+        "q3": 2.169,
         "stations": 674
       }
     },
@@ -969,7 +969,7 @@
       "gasolio_self": {
         "median": 2.169,
         "q1": 2.159,
-        "q3": 2.18,
+        "q3": 2.179,
         "stations": 137
       }
     },
@@ -977,14 +977,14 @@
       "code": "NU",
       "name": "Nuoro",
       "benzina_self": {
-        "median": 1.919,
-        "q1": 1.898,
+        "median": 1.909,
+        "q1": 1.89,
         "q3": 1.946,
         "stations": 62
       },
       "gasolio_self": {
-        "median": 2.185,
-        "q1": 2.179,
+        "median": 2.182,
+        "q1": 2.168,
         "q3": 2.199,
         "stations": 62
       }
@@ -994,13 +994,13 @@
       "name": "Ogliastra",
       "benzina_self": {
         "median": 1.914,
-        "q1": 1.899,
+        "q1": 1.896,
         "q3": 1.963,
         "stations": 24
       },
       "gasolio_self": {
         "median": 2.198,
-        "q1": 2.184,
+        "q1": 2.175,
         "q3": 2.234,
         "stations": 24
       }
@@ -1011,7 +1011,7 @@
       "benzina_self": {
         "median": 1.899,
         "q1": 1.88,
-        "q3": 1.912,
+        "q3": 1.909,
         "stations": 65
       },
       "gasolio_self": {
@@ -1027,7 +1027,7 @@
       "benzina_self": {
         "median": 1.899,
         "q1": 1.88,
-        "q3": 1.905,
+        "q3": 1.901,
         "stations": 72
       },
       "gasolio_self": {
@@ -1041,8 +1041,8 @@
       "code": "PA",
       "name": "Palermo",
       "benzina_self": {
-        "median": 1.888,
-        "q1": 1.875,
+        "median": 1.885,
+        "q1": 1.869,
         "q3": 1.899,
         "stations": 321
       },
@@ -1059,13 +1059,13 @@
       "benzina_self": {
         "median": 1.88,
         "q1": 1.869,
-        "q3": 1.901,
+        "q3": 1.899,
         "stations": 132
       },
       "gasolio_self": {
-        "median": 2.167,
+        "median": 2.163,
         "q1": 2.157,
-        "q3": 2.185,
+        "q3": 2.179,
         "stations": 132
       }
     },
@@ -1075,27 +1075,27 @@
       "benzina_self": {
         "median": 1.879,
         "q1": 1.859,
-        "q3": 1.889,
-        "stations": 327
+        "q3": 1.88,
+        "stations": 326
       },
       "gasolio_self": {
         "median": 2.16,
         "q1": 2.157,
-        "q3": 2.175,
-        "stations": 324
+        "q3": 2.169,
+        "stations": 323
       }
     },
     {
       "code": "PE",
       "name": "Pescara",
       "benzina_self": {
-        "median": 1.889,
+        "median": 1.885,
         "q1": 1.879,
-        "q3": 1.9,
+        "q3": 1.899,
         "stations": 122
       },
       "gasolio_self": {
-        "median": 2.169,
+        "median": 2.168,
         "q1": 2.159,
         "q3": 2.179,
         "stations": 122
@@ -1107,11 +1107,11 @@
       "benzina_self": {
         "median": 1.899,
         "q1": 1.88,
-        "q3": 1.906,
+        "q3": 1.9,
         "stations": 303
       },
       "gasolio_self": {
-        "median": 2.177,
+        "median": 2.169,
         "q1": 2.159,
         "q3": 2.187,
         "stations": 301
@@ -1121,13 +1121,13 @@
       "code": "PI",
       "name": "Pisa",
       "benzina_self": {
-        "median": 1.889,
+        "median": 1.882,
         "q1": 1.879,
         "q3": 1.899,
         "stations": 190
       },
       "gasolio_self": {
-        "median": 2.179,
+        "median": 2.177,
         "q1": 2.16,
         "q3": 2.189,
         "stations": 192
@@ -1139,11 +1139,11 @@
       "benzina_self": {
         "median": 1.88,
         "q1": 1.879,
-        "q3": 1.9,
+        "q3": 1.899,
         "stations": 119
       },
       "gasolio_self": {
-        "median": 2.17,
+        "median": 2.169,
         "q1": 2.159,
         "q3": 2.185,
         "stations": 118
@@ -1155,7 +1155,7 @@
       "benzina_self": {
         "median": 1.899,
         "q1": 1.88,
-        "q3": 1.9,
+        "q3": 1.899,
         "stations": 68
       },
       "gasolio_self": {
@@ -1170,13 +1170,13 @@
       "name": "Parma",
       "benzina_self": {
         "median": 1.899,
-        "q1": 1.885,
+        "q1": 1.88,
         "q3": 1.919,
         "stations": 183
       },
       "gasolio_self": {
-        "median": 2.179,
-        "q1": 2.168,
+        "median": 2.177,
+        "q1": 2.16,
         "q3": 2.198,
         "stations": 182
       }
@@ -1186,7 +1186,7 @@
       "name": "Pistoia",
       "benzina_self": {
         "median": 1.889,
-        "q1": 1.878,
+        "q1": 1.879,
         "q3": 1.899,
         "stations": 102
       },
@@ -1201,15 +1201,15 @@
       "code": "PU",
       "name": "Pesaro e Urbino",
       "benzina_self": {
-        "median": 1.897,
+        "median": 1.895,
         "q1": 1.879,
-        "q3": 1.905,
+        "q3": 1.899,
         "stations": 143
       },
       "gasolio_self": {
         "median": 2.169,
         "q1": 2.159,
-        "q3": 2.187,
+        "q3": 2.185,
         "stations": 146
       }
     },
@@ -1223,9 +1223,9 @@
         "stations": 184
       },
       "gasolio_self": {
-        "median": 2.168,
+        "median": 2.165,
         "q1": 2.159,
-        "q3": 2.18,
+        "q3": 2.179,
         "stations": 184
       }
     },
@@ -1233,8 +1233,8 @@
       "code": "PZ",
       "name": "Potenza",
       "benzina_self": {
-        "median": 1.905,
-        "q1": 1.889,
+        "median": 1.9,
+        "q1": 1.885,
         "q3": 1.939,
         "stations": 143
       },
@@ -1255,7 +1255,7 @@
         "stations": 145
       },
       "gasolio_self": {
-        "median": 2.169,
+        "median": 2.168,
         "q1": 2.159,
         "q3": 2.189,
         "stations": 146
@@ -1266,7 +1266,7 @@
       "name": "Reggio Calabria",
       "benzina_self": {
         "median": 1.899,
-        "q1": 1.889,
+        "q1": 1.88,
         "q3": 1.919,
         "stations": 183
       },
@@ -1287,7 +1287,7 @@
         "stations": 188
       },
       "gasolio_self": {
-        "median": 2.169,
+        "median": 2.168,
         "q1": 2.159,
         "q3": 2.179,
         "stations": 186
@@ -1303,7 +1303,7 @@
         "stations": 152
       },
       "gasolio_self": {
-        "median": 2.162,
+        "median": 2.16,
         "q1": 2.159,
         "q3": 2.179,
         "stations": 152
@@ -1313,7 +1313,7 @@
       "code": "RI",
       "name": "Rieti",
       "benzina_self": {
-        "median": 1.9,
+        "median": 1.899,
         "q1": 1.88,
         "q3": 1.949,
         "stations": 80
@@ -1329,15 +1329,15 @@
       "code": "RM",
       "name": "Roma",
       "benzina_self": {
-        "median": 1.899,
+        "median": 1.895,
         "q1": 1.879,
-        "q3": 1.905,
+        "q3": 1.904,
         "stations": 1203
       },
       "gasolio_self": {
-        "median": 2.168,
+        "median": 2.165,
         "q1": 2.158,
-        "q3": 2.184,
+        "q3": 2.18,
         "stations": 1199
       }
     },
@@ -1346,14 +1346,14 @@
       "name": "Rimini",
       "benzina_self": {
         "median": 1.879,
-        "q1": 1.868,
-        "q3": 1.9,
+        "q1": 1.867,
+        "q3": 1.899,
         "stations": 124
       },
       "gasolio_self": {
-        "median": 2.169,
+        "median": 2.165,
         "q1": 2.159,
-        "q3": 2.185,
+        "q3": 2.179,
         "stations": 123
       }
     },
@@ -1364,20 +1364,20 @@
         "median": 1.88,
         "q1": 1.869,
         "q3": 1.899,
-        "stations": 116
+        "stations": 114
       },
       "gasolio_self": {
         "median": 2.16,
         "q1": 2.157,
-        "q3": 2.182,
-        "stations": 115
+        "q3": 2.179,
+        "stations": 113
       }
     },
     {
       "code": "SA",
       "name": "Salerno",
       "benzina_self": {
-        "median": 1.897,
+        "median": 1.889,
         "q1": 1.869,
         "q3": 1.919,
         "stations": 352
@@ -1393,16 +1393,16 @@
       "code": "SI",
       "name": "Siena",
       "benzina_self": {
-        "median": 1.899,
+        "median": 1.897,
         "q1": 1.88,
         "q3": 1.905,
-        "stations": 120
+        "stations": 119
       },
       "gasolio_self": {
-        "median": 2.179,
+        "median": 2.169,
         "q1": 2.16,
-        "q3": 2.185,
-        "stations": 120
+        "q3": 2.182,
+        "stations": 119
       }
     },
     {
@@ -1411,13 +1411,13 @@
       "benzina_self": {
         "median": 1.849,
         "q1": 1.809,
-        "q3": 1.901,
+        "q3": 1.885,
         "stations": 60
       },
       "gasolio_self": {
         "median": 2.159,
         "q1": 2.099,
-        "q3": 2.185,
+        "q3": 2.17,
         "stations": 52
       }
     },
@@ -1425,15 +1425,15 @@
       "code": "SP",
       "name": "La Spezia",
       "benzina_self": {
-        "median": 1.894,
+        "median": 1.889,
         "q1": 1.88,
-        "q3": 1.902,
+        "q3": 1.899,
         "stations": 75
       },
       "gasolio_self": {
-        "median": 2.169,
+        "median": 2.165,
         "q1": 2.159,
-        "q3": 2.183,
+        "q3": 2.179,
         "stations": 75
       }
     },
@@ -1443,11 +1443,11 @@
       "benzina_self": {
         "median": 1.898,
         "q1": 1.88,
-        "q3": 1.9,
+        "q3": 1.899,
         "stations": 146
       },
       "gasolio_self": {
-        "median": 2.167,
+        "median": 2.165,
         "q1": 2.159,
         "q3": 2.179,
         "stations": 146
@@ -1479,9 +1479,9 @@
         "stations": 111
       },
       "gasolio_self": {
-        "median": 2.169,
+        "median": 2.165,
         "q1": 2.159,
-        "q3": 2.183,
+        "q3": 2.179,
         "stations": 111
       }
     },
@@ -1495,7 +1495,7 @@
         "stations": 182
       },
       "gasolio_self": {
-        "median": 2.173,
+        "median": 2.169,
         "q1": 2.159,
         "q3": 2.189,
         "stations": 182
@@ -1505,13 +1505,13 @@
       "code": "TE",
       "name": "Teramo",
       "benzina_self": {
-        "median": 1.897,
+        "median": 1.889,
         "q1": 1.879,
-        "q3": 1.9,
+        "q3": 1.899,
         "stations": 139
       },
       "gasolio_self": {
-        "median": 2.167,
+        "median": 2.163,
         "q1": 2.159,
         "q3": 2.189,
         "stations": 139
@@ -1529,7 +1529,7 @@
       "gasolio_self": {
         "median": 2.179,
         "q1": 2.16,
-        "q3": 2.185,
+        "q3": 2.18,
         "stations": 197
       }
     },
@@ -1537,15 +1537,15 @@
       "code": "TO",
       "name": "Torino",
       "benzina_self": {
-        "median": 1.888,
+        "median": 1.88,
         "q1": 1.879,
-        "q3": 1.9,
+        "q3": 1.899,
         "stations": 659
       },
       "gasolio_self": {
-        "median": 2.169,
+        "median": 2.165,
         "q1": 2.159,
-        "q3": 2.185,
+        "q3": 2.18,
         "stations": 657
       }
     },
@@ -1553,15 +1553,15 @@
       "code": "TP",
       "name": "Trapani",
       "benzina_self": {
-        "median": 1.899,
+        "median": 1.897,
         "q1": 1.88,
-        "q3": 1.905,
+        "q3": 1.9,
         "stations": 178
       },
       "gasolio_self": {
-        "median": 2.178,
-        "q1": 2.157,
-        "q3": 2.185,
+        "median": 2.175,
+        "q1": 2.159,
+        "q3": 2.18,
         "stations": 178
       }
     },
@@ -1575,7 +1575,7 @@
         "stations": 105
       },
       "gasolio_self": {
-        "median": 2.175,
+        "median": 2.174,
         "q1": 2.16,
         "q3": 2.18,
         "stations": 105
@@ -1609,7 +1609,7 @@
       "gasolio_self": {
         "median": 2.16,
         "q1": 2.149,
-        "q3": 2.179,
+        "q3": 2.169,
         "stations": 298
       }
     },
@@ -1633,16 +1633,16 @@
       "code": "VA",
       "name": "Varese",
       "benzina_self": {
-        "median": 1.897,
+        "median": 1.889,
         "q1": 1.88,
-        "q3": 1.9,
-        "stations": 230
+        "q3": 1.899,
+        "stations": 229
       },
       "gasolio_self": {
-        "median": 2.178,
+        "median": 2.169,
         "q1": 2.16,
-        "q3": 2.185,
-        "stations": 230
+        "q3": 2.179,
+        "stations": 229
       }
     },
     {
@@ -1665,15 +1665,15 @@
       "code": "VC",
       "name": "Vercelli",
       "benzina_self": {
-        "median": 1.887,
+        "median": 1.885,
         "q1": 1.878,
         "q3": 1.899,
         "stations": 82
       },
       "gasolio_self": {
-        "median": 2.168,
+        "median": 2.167,
         "q1": 2.159,
-        "q3": 2.184,
+        "q3": 2.179,
         "stations": 86
       }
     },
@@ -1683,13 +1683,13 @@
       "benzina_self": {
         "median": 1.88,
         "q1": 1.869,
-        "q3": 1.899,
+        "q3": 1.889,
         "stations": 260
       },
       "gasolio_self": {
         "median": 2.16,
         "q1": 2.159,
-        "q3": 2.179,
+        "q3": 2.169,
         "stations": 257
       }
     },
@@ -1699,30 +1699,30 @@
       "benzina_self": {
         "median": 1.88,
         "q1": 1.879,
-        "q3": 1.899,
-        "stations": 301
+        "q3": 1.898,
+        "stations": 300
       },
       "gasolio_self": {
-        "median": 2.169,
+        "median": 2.165,
         "q1": 2.159,
-        "q3": 2.18,
-        "stations": 300
+        "q3": 2.179,
+        "stations": 299
       }
     },
     {
       "code": "VR",
       "name": "Verona",
       "benzina_self": {
-        "median": 1.882,
+        "median": 1.88,
         "q1": 1.879,
         "q3": 1.899,
-        "stations": 328
+        "stations": 330
       },
       "gasolio_self": {
-        "median": 2.169,
+        "median": 2.165,
         "q1": 2.159,
-        "q3": 2.18,
-        "stations": 319
+        "q3": 2.179,
+        "stations": 321
       }
     },
     {
@@ -1731,7 +1731,7 @@
       "benzina_self": {
         "median": 1.897,
         "q1": 1.882,
-        "q3": 1.902,
+        "q3": 1.899,
         "stations": 39
       },
       "gasolio_self": {
@@ -1746,7 +1746,7 @@
       "name": "Viterbo",
       "benzina_self": {
         "median": 1.899,
-        "q1": 1.88,
+        "q1": 1.879,
         "q3": 1.919,
         "stations": 141
       },
@@ -1763,7 +1763,7 @@
       "benzina_self": {
         "median": 1.899,
         "q1": 1.88,
-        "q3": 1.905,
+        "q3": 1.899,
         "stations": 53
       },
       "gasolio_self": {
@@ -1774,6 +1774,6 @@
       }
     }
   ],
-  "sourceSha256": "41901a4f94600d21b223db324510e8185463da15af884b0247412f4ee01ff97f",
-  "sourceBytes": 4088135
+  "sourceSha256": "5a4cb4ae5334e7c43c76b18d322974a0bef26169b08229bc8b2a5bc71da10ab9",
+  "sourceBytes": 4088011
 }
